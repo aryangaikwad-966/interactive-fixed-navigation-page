@@ -27,8 +27,13 @@
 
       const here = location.pathname.replace(/\/+$/, '');
       document.querySelectorAll('.nav__link').forEach(a => {
+        a.addEventListener('click', () => {
+          nav.classList.remove('nav--open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
         const path = new URL(a.href, location.origin).pathname.replace(/\/+$/, '');
         if (path === here) a.setAttribute('aria-current', 'page');
       });
     })();
   
+
