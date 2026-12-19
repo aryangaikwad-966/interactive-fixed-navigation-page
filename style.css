@@ -74,7 +74,7 @@
       .nav__link:hover, .nav__link:focus-visible { transform: none; box-shadow: none; }
     }
     main {
-      padding: 100px 1rem;
+      padding: var(--nav-height) 1rem;
       line-height: 1.6;
     }
 
