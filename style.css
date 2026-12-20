@@ -9,7 +9,7 @@
       --link-hover: #0f9d58;
     }
     * { box-sizing: border-box; }
-    html { scroll-padding-top: var(--nav-height); }
+    html { scroll-behavior: smooth; scroll-padding-top: var(--nav-height); }
     body { margin: 0; font-family: Arial, sans-serif; }
     .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,1px,1px); }
     .site-header { height: var(--nav-height); }
